@@ -78,6 +78,7 @@ https://t.me/NJULUG_Blogroll
 | jjl9807's blog | https://jjl9807.com/rss.xml | https://jjl9807.com/ |
 | ZJY's blog | https://riverclouds.net/atom.xml | https://riverclouds.net/ |
 | Loopo | https://www.loopo.cc/rss.xml | https://www.loopo.cc/ |
+| NingAloha’s Blog | --- | https://ningaloha.com |
 
 
 ## OPML
